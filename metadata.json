@@ -1,0 +1,6 @@
+{
+  "name": "XYZ BEAUTY SALON",
+  "description": "Luxury beauty salon offering bespoke hair styling, bridal makeup, holistic facials, keratin treatments, and spa rituals in an atmosphere of refined elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
